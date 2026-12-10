@@ -7,4 +7,4 @@ Site estático (HTML + CSS + JS) do catálogo de protocolos injetáveis da clín
 
 Para publicar no Vercel: importe este repositório (Framework: Other). Não há etapa de build.
 
-Pendências marcadas no `index.html`: dados do responsável técnico e composição, via e sessões de cada protocolo.
+Pendências marcadas no `index.html`: dados do responsável técnico.
